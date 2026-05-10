@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- navigation bar -->
+
+    <%- include("./partials/nav") -%>
+
+        <!-- slider section -->
+
+
+        <!-- <section id="slider">
+        <div class="ad"></div>
+        <!-- Slider main container -->
+        <!-- <div class="swiper">
+
+            <div class="swiper-wrapper"> -->
+        <!-- Slides -->
+        <!-- <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+                <div class="swiper-slide"></div>
+
+            </div> -->
+        <!-- If we need pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <!-- <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div> -->
+
+
+        <!-- </div>
+
+        <div class="ad"></div> -->
+        <!-- </section>  -->
+
+        <!-- know us -->
+        <section id="know"></section>
+
+        <!-- product main section -->
+        <section id="product_container">
+            <div class="sport_container" id="cricket">
+                <h1>cricket</h1>
+                <div class="container">
+                    <!-- cards here -->
+                    <% data.forEach((data)=> { %>
+                        <div class="card">
+                            <img src="images/products/<%=data.main_images%>" alt="<%=data.product_name%>">
+                            <div class="details">
+                                <h1>
+                                    <%=data.product_name%>
+                                </h1>
+                                <span>
+                                    <%=data.price%> rs
+                                </span>
+                                <div class="buttons">
+                                    <a href="/product_details/product/<%=data._id%>">view more</a>
+                                    <a href=""><i class="bi bi-cart-fill"></i></a>
+                                    <a href="http://localhost:3000/cart/<%=data._id%>"><i class="bi bi-cart-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <% }) %>
+
+
+
+                </div>
+            </div>
+            <!-- football area -->
+
+        </section>
+
+        <!-- script -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script>
+            const swiper = new Swiper('.swiper', {
+                // Optional parameters
+
+                loop: true,
+
+                // If we need pagination
+                pagination: {
+                    el: '.swiper-pagination',
+                },
+
+                // Navigation arrows
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+
+                // And if we need scrollbar
+
+            });
+        </script>
+</body>
+
+</html>

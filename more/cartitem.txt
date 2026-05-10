@@ -1,0 +1,17 @@
+product:{
+type:mongoose.schema.objectid
+ref:products
+required:true
+}
+quantity{
+type:number
+}
+price:{
+type:number
+}
+userid:{
+type:mongoose.objectid
+ref:user
+}
+
+module.exports=cartitem

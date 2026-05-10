@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/product_upload.css">
+    <title>product upload</title>
+</head>
+
+<body>
+    <form action="/product_upload" method="POST" enctype="multipart/form-data">
+        <input class="img_upload" type="file" accept=".png,.jpg,.jpeg" name="image">
+        <input type="text" name="product_name" id="" placeholder="product name here...">
+        <textarea name="product_description" id="" cols="30" rows="10" placeholder="enter description"></textarea>
+        <input type="number" name="price" id="" value="1">
+        <input type="submit" id="">
+    </form>
+
+</body>
+
+</html>

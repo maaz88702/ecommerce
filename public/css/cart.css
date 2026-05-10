@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#cart_container{
+    width: 80%;
+    margin: 12vh auto 0 auto;
+    
+}
+#cart_container .card_wrapper .card{
+    display: flex;
+    text-transform: capitalize;
+    margin: 2rem auto;
+    box-shadow: 0 0 3px 2px rgba(0, 0, 255, 0.2);
+    align-items: center;
+    padding: 1rem;
+    width: 100%;
+    justify-content: space-between;
+    position: relative;
+
+}
+#cart_container .card_wrapper .card .cancel{
+    position: absolute;
+    top:2rem;
+    right: 2rem;
+}
+#cart_container .card_wrapper .card img{
+    height: 20rem;
+    aspect-ratio: 1/1;
+}
+#cart_container .card_wrapper .card .details{
+    width: 40%;
+    /* text-align: right; */
+}
+#cart_container hr{
+    margin: 1rem 0em;
+}
+#cart_container .total_price{
+    text-align: center;
+    text-transform: capitalize;
+    display: flex;
+    width: 10%;
+    /* float: right; */
+    margin: 0 0 0 auto;
+    flex-direction: column;
+}
+#cart_container .total_price a{
+    text-transform: uppercase;
+    padding:0.5rem 0px;
+    color: #fff;
+text-decoration: none;
+background-color: rgba(0, 0, 100, 0.3);
+border-radius: 3rem;
+}

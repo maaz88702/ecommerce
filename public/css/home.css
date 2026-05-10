@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* navigation section */
+
+
+/* slider section */
+#slider {
+    margin: 11vh 0px 1vh 0px;
+    height: 60vh;
+    width: 100vw;
+    display: flex;
+    gap: 0.4rem;
+}
+
+#slider .ad {
+    width: 15%;
+    height: 100%;
+    background-color: #555;
+}
+
+#slider .swiper {
+    height: 100%;
+    width: 70%;
+}
+
+#slider .swiper .swiper-wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+#slider .swiper .swiper-wrapper .swiper-slide {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(1){
+     background-image: url("../images/swiper/1.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(2){
+     background-image: url("../images/swiper/2.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(3){
+     background-image: url("../images/swiper/3.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(4){
+     background-image: url("../images/swiper/4.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(5){
+     background-image: url("../images/swiper/5.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(6){
+     background-image: url("../images/swiper/6.jpg");
+}
+#slider .swiper .swiper-wrapper .swiper-slide:nth-child(6){
+     background-image: url("../images/swiper/7.jpg");
+}
+
+
+/* know us */
+#know {
+    width: 100vw;
+    height: 28vh;
+    background-image: url("../images/image_search_1617595880293.jpg");
+    background-size: 100% 100%;
+}
+
+
+/* product section */
+
+#product_container {
+    width: 100vw;
+    background-color: rgba(0, 100, 200, 0.1);
+    /* height: 100vh; */
+    padding-top: 4vh;
+}
+
+#product_container .sport_container {
+    width: 100vw;
+
+}
+
+#product_container .sport_container>h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+}
+
+#product_container .sport_container .container {
+    width: 100%;
+    padding: 2vh 4vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 0.3rem;
+}
+
+#product_container .sport_container .container .card {
+    /* height: 50vh; */
+    width: 300px;
+    background-color: #fff;
+    border: none;
+    box-shadow: 1px 1px 1px 0px rgba(0, 0, 0, 0.1);
+    padding: 0.8rem;
+    border-radius: 12px;
+    box-shadow: 0px 0px 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+#product_container .sport_container .container .card img {
+    height: 70%;
+    width: 100%;
+}
+
+#product_container .sport_container .container .card h1 {
+    text-transform: capitalize;
+    color: red;
+}
+
+#product_container .sport_container .container .card span {
+    color: blue;
+}
+
+#product_container .sport_container .container .card .buttons {
+    margin: 1rem 0px;
+}
+
+#product_container .sport_container .container .card .buttons a {
+    text-decoration: none;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1rem;
+    border: 1px solid #000;
+    background-color: #000077;
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+
+}
+
+#product_container .sport_container .container .card .buttons i {
+    padding: 0.5rem;
+    background-color: #555;
+    color: #fff;
+}

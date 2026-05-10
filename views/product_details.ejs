@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/nav.css">
+  <link rel="stylesheet" href="../../icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../../css/product_details.css">
+  <title>product details</title>
+</head>
+
+<body>
+  <!-- navigation bar -->
+  <%- include("./partials/nav") %>
+    <!-- navigation bar -->
+
+    <!-- cart section -->
+    <% data.forEach((data)=> { %>
+
+      <div class="items_card">
+        <div class="delete"><i class="bi bi-x-lg"></i></div>
+        <img src="../../images/products/<%=data.main_images%>" alt="<%=data.product_name%>">
+        <div class="details">
+          <p>
+            <%=data._id %>
+          </p>
+          <p>
+            <%=data.product_name %>
+          </p>
+          <p>price : <span>
+              <%= data.price%>$
+            </span></p>
+          <p>
+            <%=data.product_description %>
+          </p>
+
+        </div>
+        <% }) %>
+</body>
+
+</html>

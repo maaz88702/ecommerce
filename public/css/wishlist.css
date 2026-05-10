@@ -1,0 +1,40 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* products section */
+#cards_container{
+    width: 100%;
+    margin: 13vh 0 1vh 0;
+}
+#cards_container .card{
+    width: 80%;
+    height: 40vh;
+    margin: 2vh auto;
+    position: relative;
+    display: flex;
+    box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.2);
+    padding: 2%;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+#cards_container .card .remove{
+    position: absolute;
+    top: 3%;
+    right: 2%;
+}
+#cards_container .card img{
+    height: 100%;
+    aspect-ratio: 1/1;
+    /* width: 100%; */
+}
+#cards_container .card .details{
+    display: flex;
+    text-align: right;
+    text-transform: capitalize;
+    flex-direction: column;
+}
